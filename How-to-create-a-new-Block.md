@@ -47,7 +47,7 @@ where
   - `${HEADER_FILES}` is a list of `.h` files needed by your block
 
 - Add you main header to the `toolbox.h` file
-- Add the code needed for the creation of your class in `Block.cpp`, `Block::instantiateBlockWithClassName` method. The string passed as argument is the one you specify in the S-Function block in Simulink (see next section)
+- Add the code needed for the creation of your class in `factory.cpp`, `Block::instantiateBlockWithClassName` method. The string passed as argument is the one you specify in the S-Function block in Simulink (see next section)
 
 #### Simulink
 
