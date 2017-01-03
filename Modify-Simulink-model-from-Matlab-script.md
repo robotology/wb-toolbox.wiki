@@ -49,9 +49,6 @@ for i = 1 : length(portinfo.Inport)
     portName = sprintf('%s/In%d',systemName, i);
     add_block('simulink/Sources/In1', portName, 'MakeNameUnique', 'on');
     inHandle = get_param(portName,'PortHandles');
-%     add_line(systemName, sprintf('In%d/1', i), sprintf('S-Function/%d',i), 'autorouting', 'on');
-    %I would prefer to use handles, but for some reason I get
-    %Invalid port handle
     add_line(systemName, inHandle.Outport(1), portinfo.Inport(i), 'autorouting', 'on')
 end
 
